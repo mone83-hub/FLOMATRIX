@@ -1,0 +1,13 @@
+{
+  "name": "flomatrix",
+  "version": "0.0.1",
+  "description": "Komplette micro:bit LED- und Sprite-API für eine externe 8x16-Matrix.",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "main.ts"
+  ],
+  "public": true,
+  "preferredEditor": "tsprj"
+}
